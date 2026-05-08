@@ -1,5 +1,5 @@
 ## Introduction
-This is an analysis of a dataset that is "aimed at the case of customers' default payments in Taiwan and compares the predictive accuracy of probability of default among six data mining methods."
+This is an analysis in Python of a dataset that is "aimed at the case of customers' default payments in Taiwan and compares the predictive accuracy of probability of default among six data mining methods."
 
 ## Dataset
 The dataset was obtained from the UCI Machine Learning Repository here: https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients (link last checked 01 August 2025).
